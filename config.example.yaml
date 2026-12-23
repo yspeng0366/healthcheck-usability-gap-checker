@@ -1,0 +1,16 @@
+# Example evidence shape only -- every value below is an example,
+# not a real service, endpoint, account or credential.
+evidence:
+  healthz_status: 200          # example HTTP status
+  auth_configured: true        # example
+  account_configured: false    # example: up but no account -> empty_workbench
+  model_configured: true       # example
+  configured_items:            # example names only
+    - auth
+    - backend
+  probe_result: not_run        # ok | fail | not_run | unknown
+  registration_open: false     # example switch state
+  auto_update_enabled: false   # example switch state
+  expected_switches:
+    registration_open: false   # example expectation
+    auto_update_enabled: false # example expectation
